@@ -1,0 +1,6 @@
+A video I watched recently about game development was about DLSS 5. It's basically supposed to use AI to upscale the graphics to make the game you are playing more detailed. There has been a lot of controversy about NVIDIA's new upscaling technology, DLSS 5. I can see why people are not big fans of DLSS 5 because if the game uses real actors for modeling, it can make them look like a different person; Resident Evil 9 is a good example because the main character, Grace Ashcoft, looks like a different person. I also saw it consume more power and give you lower FPS.
+
+
+When I was doing the Flappy Bird project, I learned how to make my objects react to other objects. I had to "add component" and then add Rigidbody2D and CircleCollider for both the bird and the pipe. So when my bird hit the pipe, it stopped.
+
+An issue while I was doing it was that my bird wasn't responding to the space key, which I set as the jump button. I looked it up, and I found out I had to go to Project Settings, then to Player, and find "Active input handling". After doing that, my bird was responding to the space key.
