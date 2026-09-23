@@ -2,3 +2,4 @@ I recently watched a nine‑minute video about someone creating a custom map for
 
 In Unity, I learned how to spawn clouds randomly throughout my game. I started by opening the Effects tab and adding a Particle System. I positioned the system on the right side of my scene and rotated it so the particles moved left. After switching the shape to Edge, I adjusted the start lifetime, start size, and rate‑over‑time settings until the effect looked right. Finally, I added a cloud sprite to complete the system.
 
+An issue I ran into was adding a sound effect that should play a ding every time the player passes a pipe. I checked my script and confirmed that the sound cue was set to trigger on pipe collision, but when I tested the game, the sound still didn’t play. To fix it, I retyped the sound cue in the script, tested again, and the effect started working correctly.
