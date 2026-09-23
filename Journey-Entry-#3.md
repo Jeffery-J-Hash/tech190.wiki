@@ -1,1 +1,4 @@
-hh
+I recently watched a nine‑minute video about someone creating a custom map for Batman: Arkham City using Unreal Engine. The creator walked through the entire process of building his own level, reusing the game’s existing assets in creative ways. It was genuinely fun to watch—almost like seeing new content come to life from familiar pieces. Since Arkham City is one of my favorite superhero games, seeing people make custom levels really inspires me to try making one myself just for fun.
+
+In Unity, I learned how to spawn clouds randomly throughout my game. I started by opening the Effects tab and adding a Particle System. I positioned the system on the right side of my scene and rotated it so the particles moved left. After switching the shape to Edge, I adjusted the start lifetime, start size, and rate‑over‑time settings until the effect looked right. Finally, I added a cloud sprite to complete the system.
+
