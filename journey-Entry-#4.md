@@ -1,1 +1,5 @@
-jj
+I was watching videos about people building maps and exploring them in Garry's Mod (Gmod for short). Seeing how they put the levels together reminds me of game development and my progression with Flappy Bird. Also I remember making games is to just be creative and giving you the fun tools to play around with.
+
+In Unity, I learned how to make my character move using the keyboard. I put a script that tells the game, "When I press these keys, move the character this way." Seeing it move around gave me a great feeling. It also taught me the general basics of bringing a game to life.
+
+While building my Flappy Bird level, I noticed that my pipes were too close together and too short. Because of that, the bird didn’t have enough time to jump between them, making the game frustrating instead of challenging. To fix the issue, I spaced the pipes farther apart and tested the level again. Once the timing felt right, the game became much more enjoyable.
