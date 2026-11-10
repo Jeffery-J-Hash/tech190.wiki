@@ -1,1 +1,5 @@
-jjj
+I learned that code does not always work the first time, even when it seems correct. Developers spend a lot of time testing, debugging, and fixing unexpected issues. While working in Unity, I had to troubleshoot problems with my scripts and game mechanics before they worked properly. This showed me that problem-solving and patience are important skills for game development.
+
+I gave my enemy knockback by creating a script that pushes the enemy away when it gets hit. The script finds the direction opposite of the player and applies velocity to the enemy's Rigidbody2D using a knockback force value. While being knocked back, the enemy enters a knockback state so it cannot move normally. A coroutine then waits for the knockback duration, stops the enemy's movement, and keeps it stunned for a short time. After the stun timer finishes, the enemy returns to its idle state and can move again
+
+A challenge I faced was controlling how long the knockback effect lasted. Without stopping the enemy's velocity, the enemy could continue sliding across the screen for too long. To fix this, I used a coroutine that waited for the knockback duration, reset the velocity to zero, and then applied a short stun before returning the enemy to its normal state.
