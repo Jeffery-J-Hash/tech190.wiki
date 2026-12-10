@@ -1,1 +1,8 @@
-jjj
+Every year, The Game Awards are hosted to celebrate the gaming industry. The event showcases games that win in different categories, such as Best Art Direction, Best Sound Design, and Best Ongoing Game. The main purpose of the show is to honor these games, giving respect and recognition to the developers for their achievements. I want to talk about the game awards because it could be interesting to talk about as a Game development topic and as I'm typing this, it'll be hosted later today, December 10th.
+
+
+I learned to make a script where my music can carry over to different scenes in my game. This script uses a design pattern called a Singleton to make sure that only one background music player ever exists in the game. At the top, it creates a static instance variable, which acts as a global reference so other scripts can easily find the music manager. When the game first starts, the Awake function runs and checks if an instance already exists. Because it is the first one, it assigns itself as the main instance and uses the DontDestroyOnLoad command. This command is important because it tells Unity to keep the music manager alive forever, even when you switch from the Main Menu to the actual gameplay levels.
+
+I ran into a problem when switching to a scene that didn't have a Music Manager script. Because of the DontDestroyOnLoad command, the menu music would carry over and keep playing. This caused an audio clash, where the carried-over music would overlap with the new music already playing in the level. To fix this, I created a StopMusic script. Essentially, this script finds the persistent Music Manager and destroys its GameObject, stopping the old music so the new level's audio can play cleanly.
+
+
